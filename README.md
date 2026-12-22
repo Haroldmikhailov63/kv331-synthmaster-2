@@ -62,3 +62,4 @@ Learn the mod matrix before you touch the effects rack. Assign the mod wheel to 
 Kv331 Synthmaster 2 is a product of KV331 Audio. Product names and trademarks belong to their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:d7413b6357 -->
+
